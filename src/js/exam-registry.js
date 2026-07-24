@@ -54,6 +54,19 @@ const examRegistry = {
         difficulty: 'Intermediate',
         lastUpdated: '2026-05-30'
     },
+    'otca-v1.0': {
+        id: 'otca-v1.0',
+        name: 'OTCA - OpenTelemetry Certified Associate',
+        description: 'Practice exam for the OpenTelemetry Certified Associate certification covering fundamentals of observability, the OpenTelemetry API and SDK, the OpenTelemetry Collector, and maintaining and debugging observability pipelines.',
+        file: 'exams/otca-exam-v1.0.js',
+        version: '1.0',
+        totalQuestions: 100,
+        practiceQuestionsNote: '100 practice questions in this platform',
+        passingScore: 75,
+        topics: ['Fundamentals of Observability', 'The OpenTelemetry API and SDK', 'The OpenTelemetry Collector', 'Maintaining and Debugging Observability Pipelines'],
+        difficulty: 'Beginner to Intermediate',
+        lastUpdated: '2026-07-24'
+    },
     'pca-v1.0': {
         id: 'pca-v1.0',
         name: 'PCA - Prometheus Certified Associate',

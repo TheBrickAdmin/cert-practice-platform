@@ -1,6 +1,6 @@
 # 🎓 Certification Practice Platform
 
-A comprehensive, scalable web application for practicing certification exams with interactive features, real-time scoring, question flagging, and detailed progress tracking. Currently featuring CAPA (Certified Argo Project Associate), CGOA (Certified GitOps Associate), DDF (Datadog Fundamentals), CBA (Certified Backstage Associate), and PCA (Prometheus Certified Associate) certification exam preparation.
+A comprehensive, scalable web application for practicing certification exams with interactive features, real-time scoring, question flagging, and detailed progress tracking. Currently featuring CAPA (Certified Argo Project Associate), CGOA (Certified GitOps Associate), DDF (Datadog Fundamentals), CBA (Certified Backstage Associate), PCA (Prometheus Certified Associate), and OTCA (OpenTelemetry Certified Associate) certification exam preparation.
 
 ## ⚠️ Important Disclaimer
 
@@ -74,7 +74,8 @@ src/                          # 📦 Shareable Application
     ├── cba-exam-v1.0.js     # CBA certification exam data
     ├── cgoa-exam-v1.0.js    # CGOA certification exam data
     ├── ddf-exam-v1.0.js     # DDF certification exam data
-    └── pca-exam-v1.0.js     # PCA certification exam data
+    ├── pca-exam-v1.0.js     # PCA certification exam data
+    └── otca-exam-v1.0.js    # OTCA certification exam data
 
 ai-templates/                 # 🤖 AI-Assisted Exam Creation
 ├── ai-prompt-template.md    # Complete AI prompt template
@@ -158,6 +159,19 @@ ai-templates/                 # 🤖 AI-Assisted Exam Creation
 - **Instrumentation and Exporters** (16%): 16 questions
 - **Alerting & Dashboarding** (18%): 18 questions
 
+### 6. OpenTelemetry Certified Associate (OTCA) v1.0
+- **📊 Questions**: 100 comprehensive practice questions
+- **🎯 Topics**: Fundamentals of Observability, The OpenTelemetry API and SDK, The OpenTelemetry Collector, Maintaining and Debugging Observability Pipelines
+- **✅ Passing Score**: 75% (Aim for 85%+ for exam readiness)
+- **⏱️ Time Limit**: 90 minutes (practice mode has no time limit)
+- **📈 Difficulty**: Beginner to Intermediate
+
+#### Topic Coverage:
+- **Fundamentals of Observability** (18%): 18 questions
+- **The OpenTelemetry API and SDK** (46%): 46 questions
+- **The OpenTelemetry Collector** (26%): 26 questions
+- **Maintaining and Debugging Observability Pipelines** (10%): 10 questions
+
 
 
 ## 🚀 Getting Started
@@ -175,7 +189,7 @@ python -m http.server 8000
 ```
 
 ### Features:
-- ✅ **Multiple exams** (CAPA + CGOA + DDF + CBA + PCA + more coming)
+- ✅ **Multiple exams** (CAPA + CGOA + DDF + CBA + PCA + OTCA + more coming)
 - ✅ **Professional architecture**
 - ✅ **Question flagging and filtering**
 - ✅ **Easy to add new exams**
@@ -196,7 +210,7 @@ python -m http.server 8000
 ## 🎯 How to Use the Platform
 
 ### Study Workflow
-1. **Select Exam**: Choose from CAPA, CGOA, DDF, CBA, or PCA certification exams
+1. **Select Exam**: Choose from CAPA, CGOA, DDF, CBA, PCA, or OTCA certification exams
 2. **Configure Practice**: Set questions per page (5-100 or all)
 3. **Practice**: Answer questions with immediate feedback
 4. **Flag Questions**: Mark difficult questions for later review
