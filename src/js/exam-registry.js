@@ -54,6 +54,19 @@ const examRegistry = {
         difficulty: 'Intermediate',
         lastUpdated: '2026-05-30'
     },
+    'cca-v1.0': {
+        id: 'cca-v1.0',
+        name: 'CCA - Cilium Certified Associate',
+        description: 'Practice exam for the Cilium Certified Associate certification covering installation and configuration, architecture, network policy, service mesh, network observability, Cluster Mesh, eBPF, and BGP and external networking.',
+        file: 'exams/cca-exam-v1.0.js',
+        version: '1.0',
+        totalQuestions: 100,
+        practiceQuestionsNote: '100 practice questions in this platform',
+        passingScore: 75,
+        topics: ['Installation and Configuration', 'Architecture', 'Network Policy', 'Service Mesh', 'Network Observability', 'Cluster Mesh', 'eBPF', 'BGP and External Networking'],
+        difficulty: 'Intermediate',
+        lastUpdated: '2026-12-13'
+    },
     'otca-v1.0': {
         id: 'otca-v1.0',
         name: 'OTCA - OpenTelemetry Certified Associate',

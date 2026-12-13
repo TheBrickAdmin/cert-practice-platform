@@ -1,6 +1,6 @@
 # 🎓 Certification Practice Platform
 
-A comprehensive, scalable web application for practicing certification exams with interactive features, real-time scoring, question flagging, and detailed progress tracking. Currently featuring CAPA (Certified Argo Project Associate), CGOA (Certified GitOps Associate), DDF (Datadog Fundamentals), CBA (Certified Backstage Associate), PCA (Prometheus Certified Associate), and OTCA (OpenTelemetry Certified Associate) certification exam preparation.
+A comprehensive, scalable web application for practicing certification exams with interactive features, real-time scoring, question flagging, and detailed progress tracking. Currently featuring CAPA (Certified Argo Project Associate), CGOA (Certified GitOps Associate), DDF (Datadog Fundamentals), CBA (Certified Backstage Associate), PCA (Prometheus Certified Associate), OTCA (OpenTelemetry Certified Associate), and CCA (Cilium Certified Associate) certification exam preparation.
 
 ## ⚠️ Important Disclaimer
 
@@ -72,6 +72,7 @@ src/                          # 📦 Shareable Application
 └── exams/
     ├── capa-exam-v1.0.js    # CAPA certification exam data    
     ├── cba-exam-v1.0.js     # CBA certification exam data
+    ├── cca-exam-v1.0.js     # CCA certification exam data
     ├── cgoa-exam-v1.0.js    # CGOA certification exam data
     ├── ddf-exam-v1.0.js     # DDF certification exam data
     ├── pca-exam-v1.0.js     # PCA certification exam data
@@ -172,6 +173,23 @@ ai-templates/                 # 🤖 AI-Assisted Exam Creation
 - **The OpenTelemetry Collector** (26%): 26 questions
 - **Maintaining and Debugging Observability Pipelines** (10%): 10 questions
 
+### 7. Cilium Certified Associate (CCA) v1.0
+- **📊 Questions**: 100 comprehensive practice questions
+- **🎯 Topics**: Installation and Configuration, Architecture, Network Policy, Service Mesh, Network Observability, Cluster Mesh, eBPF, BGP and External Networking
+- **✅ Passing Score**: 75% (Aim for 85%+ for exam readiness)
+- **⏱️ Time Limit**: 90 minutes (practice mode has no time limit)
+- **📈 Difficulty**: Intermediate
+
+#### Topic Coverage:
+- **Installation and Configuration** (10%): 10 questions
+- **Architecture** (20%): 20 questions
+- **Network Policy** (18%): 18 questions
+- **Service Mesh** (16%): 16 questions
+- **Network Observability** (10%): 10 questions
+- **Cluster Mesh** (10%): 10 questions
+- **eBPF** (10%): 10 questions
+- **BGP and External Networking** (6%): 6 questions
+
 
 
 ## 🚀 Getting Started
@@ -189,7 +207,7 @@ python -m http.server 8000
 ```
 
 ### Features:
-- ✅ **Multiple exams** (CAPA + CGOA + DDF + CBA + PCA + OTCA + more coming)
+- ✅ **Multiple exams** (CAPA + CGOA + DDF + CBA + PCA + OTCA + CCA + more coming)
 - ✅ **Professional architecture**
 - ✅ **Question flagging and filtering**
 - ✅ **Easy to add new exams**
@@ -210,7 +228,7 @@ python -m http.server 8000
 ## 🎯 How to Use the Platform
 
 ### Study Workflow
-1. **Select Exam**: Choose from CAPA, CGOA, DDF, CBA, PCA, or OTCA certification exams
+1. **Select Exam**: Choose from CAPA, CGOA, DDF, CBA, PCA, OTCA, or CCA certification exams
 2. **Configure Practice**: Set questions per page (5-100 or all)
 3. **Practice**: Answer questions with immediate feedback
 4. **Flag Questions**: Mark difficult questions for later review
