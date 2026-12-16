@@ -1,6 +1,17 @@
 // Exam Practice Application - Exam Functions
 // Handles question loading, answering, scoring, and reporting
 
+// Escape exam content so literal text like <pending> or <token> is shown
+// as-is instead of being parsed as HTML tags.
+function escapeHtml(value) {
+    return String(value ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+}
+
 function answerQuestion(questionId, selectedAnswer) {
     app.userAnswers[questionId] = selectedAnswer;
     
@@ -95,22 +106,22 @@ function loadQuestions() {
                     </span>
                 </div>
             </div>
-            <p><strong>${q.question}</strong></p>
+            <p><strong>${escapeHtml(q.question)}</strong></p>
             <div class="options">
                 ${q.options.map((option, index) => `
                     <label>
                         <input type="radio" name="q${q.id}" value="${String.fromCharCode(65 + index)}" 
                                onchange="answerQuestion(${q.id}, '${String.fromCharCode(65 + index)}')"
                                ${app.userAnswers[q.id] === String.fromCharCode(65 + index) ? 'checked' : ''}>
-                        ${String.fromCharCode(65 + index)}) ${option}
+                        ${String.fromCharCode(65 + index)}) ${escapeHtml(option)}
                     </label>
                 `).join('')}
             </div>
             <div class="answer-section" id="answer${q.id}" ${app.userAnswers[q.id] ? 'class="show"' : ''}>
-                <div class="correct-answer">✅ Correct Answer: ${window.correctAnswers[q.id]}) ${q.answer}</div>
+                <div class="correct-answer">✅ Correct Answer: ${window.correctAnswers[q.id]}) ${escapeHtml(q.answer)}</div>
             </div>
             <div class="explanation" id="explanation${q.id}" ${app.userAnswers[q.id] ? 'class="show"' : ''}>
-                <strong>Explanation:</strong> ${q.explanation}
+                <strong>Explanation:</strong> ${escapeHtml(q.explanation)}
             </div>
         `;
         container.appendChild(questionDiv);
@@ -667,11 +678,11 @@ function reviewMissedQuestions() {
                                     <h4>Question ${missed.questionNumber}</h4>
                                     <span class="result-indicator incorrect">❌ Incorrect</span>
                                 </div>
-                                <div class="question-text">${question.question}</div>
+                                <div class="question-text">${escapeHtml(question.question)}</div>
                                 <div class="answer-comparison">
                                     ${missed.selectedAnswer ? `
                                         <div class="your-answer incorrect">
-                                            <strong>Your Answer (${missed.selectedAnswer}):</strong> ${selectedAnswerText}
+                                            <strong>Your Answer (${missed.selectedAnswer}):</strong> ${escapeHtml(selectedAnswerText)}
                                         </div>
                                     ` : `
                                         <div class="your-answer incorrect">
@@ -679,7 +690,7 @@ function reviewMissedQuestions() {
                                         </div>
                                     `}
                                     <div class="correct-answer">
-                                        <strong>Correct Answer (${missed.correctAnswer}):</strong> <span class="answer-text">${correctAnswerText}</span>
+                                        <strong>Correct Answer (${missed.correctAnswer}):</strong> <span class="answer-text">${escapeHtml(correctAnswerText)}</span>
                                     </div>
                                 </div>
                                 <div class="question-actions">
